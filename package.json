@@ -1,0 +1,16 @@
+{
+  "name": "tire-stock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-owner tire stock, sales and profit tracker. Static frontend + Vercel serverless API + Postgres.",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env dev-server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
